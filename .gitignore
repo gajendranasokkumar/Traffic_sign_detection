@@ -124,7 +124,7 @@ dmypy.json
 
 # PyTorch / Machine Learning
 *.pth
-*.pt
+# *.pt
 # Uncomment the line below if you want to ignore model weights
 # Model/weights/
 *.onnx
